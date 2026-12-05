@@ -183,3 +183,33 @@ The Week 6 prototype may have fewer screens and less information than the origin
 If participants have already completed the original test, they might remember where certain information is located, which could make their performance better for reasons unrelated to the redesign.
 Week 7 Production Measurement
 In a real ordering system, I would track a fee-breakdown-viewed event on the cart screen before the user proceeds to payment. This would help measure how often guests encounter the breakdown across restaurants, although viewing it would not prove they understood every charge.
+## Week 6: Design Review 6A — Comparison and Confounds
+
+### Participant Observations
+
+**Participant 1**
+
+Recorded session time: 58.90 seconds.
+
+P1 reported that the redesigned ordering experience was easier to understand but suggested adding actual food photographs. P1 independently located the fee breakdown and was able to enter the FARO5 discount code. However, P1 was unable to complete checkout.
+
+**Participant 2**
+
+Recorded session time: 19.48 seconds.
+
+P2 noticed that the redesigned interface looked different and also expressed a preference for actual food photographs. P2 suggested displaying the quantity of each item already added to the cart directly on the menu screen. This would provide clearer feedback without requiring guests to open the cart.
+
+P2 independently located the discount code field and the pricing breakdown but was unable to complete checkout.
+
+### Comparison Findings
+
+Both returning participants independently located the fee breakdown, compared with 0 of 2 participants during Week 2.
+
+However, both participants completed checkout during Week 2, while neither completed checkout during Week 6.
+
+Although the redesigned sessions were shorter, this cannot be interpreted as improved checkout efficiency because neither participant successfully finished the ordering process.
+### Additional Confounds
+
+7. Discount functionality was repaired in the redesigned build. Participants' ability to enter and use FARO5 may be influenced by this functional change rather than the improved placement of pricing information. The original Week 2 discount failure remains undiagnosed.
+
+8. Neither participant could complete checkout in the redesigned build. This makes the shorter session times misleading because participants did not reach the same successful endpoint as they did during Week 2. The shorter times may reflect an incomplete ordering experience rather than improved efficiency.
