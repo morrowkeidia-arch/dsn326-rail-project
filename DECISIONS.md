@@ -336,12 +336,12 @@ The participants will attempt all five original tasks. My primary focus will be 
 I will also document the known checkout limitation so that unsuccessful payment completion is not mistaken for participant error.
 
 Target testing dates: November 30–December 1, 2026. Participants and session times are pending confirmation.
-### FARO5 Follow-Up Investigation — December 4, 2026
+### FARO5 Follow-Up Investigation
 
-Following the Week 2 instructor feedback, I conducted a separate test of the FARO5 discount code.
+During a researcher-led test of the redesigned build, I entered FARO5 and received the confirmation message "FARO5 applied: $5.00 off."
 
-I entered FARO5 into the discount field and applied it. The screen displayed "FARO5 applied: $5.00 off." The subtotal was $28.25, the discount was $5.00, the service fee was $2.33, and the displayed estimated total was $25.57.
+The subtotal was $28.25, the discount was $5.00, the service fee was $2.33, and the displayed estimated total was $25.57.
 
-The original Week 2 failure could not be reproduced in this follow-up test. The cause of the original failure remains unknown.
+The Bolt development history confirms that the discount functionality was repaired on November 27, 2026. This introduces a confound because improvements in Task 3 may result from repaired functionality rather than improved pricing transparency.
 
-This was a separate researcher-led investigation, not a participant session. It does not change the original Week 2 results.
+The original Week 2 legacy discount failure remains undiagnosed.
