@@ -183,33 +183,179 @@ The Week 6 prototype may have fewer screens and less information than the origin
 If participants have already completed the original test, they might remember where certain information is located, which could make their performance better for reasons unrelated to the redesign.
 Week 7 Production Measurement
 In a real ordering system, I would track a fee-breakdown-viewed event on the cart screen before the user proceeds to payment. This would help measure how often guests encounter the breakdown across restaurants, although viewing it would not prove they understood every charge.
-## Week 6: Design Review 6A — Comparison and Confounds
+## Week 6: Studio A — Comparison and Confounds
 
-### Participant Observations
+Design Review 6A
+
+Backlog Item: HEARD-204 — Guests Don't Know What They'll Pay Until the Last Screen
+
+### 1. Method
+
+**Script used:** The same five tasks from Week 2 were used as the basis for this comparison. Exact wording and order were not independently documented during the Week 6 sessions.
+
+**Participants:** I recruited the same two adults from Week 2. Both are outside DSN 326.
+
+| Participant | Device | Role card | Recruited how |
+|---|---|---|---|
+| P1 | Computer | Guest — first order (original role; reuse not documented) | Returning Week 2 participant |
+| P2 | Computer | Guest — first order (original role; reuse not documented) | Returning Week 2 participant |
+
+Both participants tested my redesigned Riverbend Grill ordering prototype built in Bolt during Week 5.
+
+The computer was used instead of a mobile device. This introduces a device-related limitation when comparing the redesigned experience with the original mobile ordering experience.
+
+**Consent line read:** Not separately documented for Week 6.
+
+**Timing method:** I recorded the entire session for each participant rather than timing each task separately. This limits my ability to compare individual task performance.
+
+### 2. Raw results
+
+| Task | P1 (wk2) | P2 (wk2) | P1 (wk6) | P2 (wk6) |
+|---|---|---|---|---|
+| 1. Choose Dinner | Y / NR | Y / NR | Not separately recorded | Not separately recorded |
+| 2. Change Your Mind | Y / NR | Y / NR | Not separately recorded | Not separately recorded |
+| 3. Use a Discount | N / NR | N / NR | Y / NR | Y / NR |
+| 4. Understand the Total | Y* / NR | Y* / NR | Breakdown found / NR | Breakdown found / NR |
+| 5. Finish Ordering | Y / NR | Y / NR | N / NR | N / NR |
+
+NR = Individual task time not recorded.
+
+*During Week 2, both participants reported confidence in their final total, although neither located the itemized fee breakdown.
+
+During Week 6, both participants located the fee breakdown. Their confidence in the final total was not separately documented using the original Task 4 completion criterion.
+
+#### Overall Session Times
+
+| Participant | Week 2 | Week 6 |
+|---|---|---|
+| P1 | 5:00 | 58.90 seconds |
+| P2 | 1:24 | 19.48 seconds |
+
+These are overall session times, not individual task times.
+
+Although both participants spent less time using the redesigned version, neither completed checkout. Therefore, I cannot claim that the redesigned ordering process was faster overall.
+
+#### Observation Notes
 
 **Participant 1**
 
-Recorded session time: 58.90 seconds.
+P1 completed the session in 58.90 seconds. He reported that the redesigned interface was easier to understand but suggested including actual photographs of the food.
 
-P1 reported that the redesigned ordering experience was easier to understand but suggested adding actual food photographs. P1 independently located the fee breakdown and was able to enter the FARO5 discount code. However, P1 was unable to complete checkout.
+He found the fee breakdown and successfully entered FARO5. The discount was applied to the total.
+
+When he attempted to check out, the checkout button did not respond. There was no visible reaction or error message.
 
 **Participant 2**
 
-Recorded session time: 19.48 seconds.
+P2 completed the session in 19.48 seconds. He noticed that the interface looked different and also suggested including actual food photographs.
 
-P2 noticed that the redesigned interface looked different and also expressed a preference for actual food photographs. P2 suggested displaying the quantity of each item already added to the cart directly on the menu screen. This would provide clearer feedback without requiring guests to open the cart.
+He recommended displaying the quantity of each item already added to the cart directly on the menu screen. This would make it easier to know how many of each item had been selected without opening the cart.
 
-P2 independently located the discount code field and the pricing breakdown but was unable to complete checkout.
+He successfully applied FARO5 and located the pricing breakdown.
 
-### Comparison Findings
+Like P1, he was unable to complete checkout because the checkout button did not respond when clicked.
 
-Both returning participants independently located the fee breakdown, compared with 0 of 2 participants during Week 2.
+These notes paraphrase participant feedback rather than presenting verbatim transcripts.
 
-However, both participants completed checkout during Week 2, while neither completed checkout during Week 6.
+### 3. The pre-registered measure
 
-Although the redesigned sessions were shorter, this cannot be interpreted as improved checkout efficiency because neither participant successfully finished the ordering process.
-### Additional Confounds
+Original pre-registration dated November 8, 2026.
 
-7. Discount functionality was repaired in the redesigned build. Participants' ability to enter and use FARO5 may be influenced by this functional change rather than the improved placement of pricing information. The original Week 2 discount failure remains undiagnosed.
+**The measure I named in Week 2:**
 
-8. Neither participant could complete checkout in the redesigned build. This makes the shorter session times misleading because participants did not reach the same successful endpoint as they did during Week 2. The shorter times may reflect an incomplete ordering experience rather than improved efficiency.
+I will measure how many participants can independently find the fee breakdown before reaching the payment screen.
+
+**Current Baseline (Week 2)**
+
+Participant 1: Did not find the fee breakdown (0).
+
+Participant 2: Did not find the fee breakdown (0).
+
+Current result: 0 out of 2 participants.
+
+**The threshold I set:**
+
+I will consider my design successful if both participants (2 out of 2) can find the fee breakdown in the cart before reaching the payment screen without assistance.
+
+**Failure Threshold**
+
+I will consider my design unsuccessful if one or both participants cannot find the fee breakdown before reaching the payment screen without assistance.
+
+**What happened:**
+
+- Week 2: 0 of 2 participants located the fee breakdown.
+- Week 6: 2 of 2 participants located the fee breakdown.
+- Week 2: 0 of 2 participants successfully applied FARO5.
+- Week 6: 2 of 2 participants successfully applied FARO5.
+- Week 2: 2 of 2 participants completed checkout.
+- Week 6: 0 of 2 participants completed checkout.
+
+**Did I hit it?**
+
+Partly verified. Both participants located the fee breakdown, which matches the count established in my original success threshold. However, independent discovery without assistance was not separately documented.
+
+I believe the redesigned pricing information made the charges easier to locate. However, locating the breakdown does not necessarily mean that participants understood every charge or were more likely to complete their purchase.
+
+This relates directly to Marisol and Dev Raman's Week 2 feedback. Both original participants felt confident about their total even though neither found the itemized breakdown.
+
+My Week 6 results demonstrate why pricing visibility and checkout completion must be evaluated separately. Both participants found the breakdown, but neither completed checkout.
+
+### 4. Why this comparison is unfair to the original
+
+1. **Whichever way you ran it, the people are a confound.** If you re-tested the same two, they had seen the flow before and part of any improvement is memory, not design. If you recruited two fresh people, nobody used both versions and part of any difference is the people, not the design. Name which one you took and what you noticed: age, tech comfort, whether English is their first language, how much patience they had.
+
+   *The reason you can't fix it:* the same person can't see a flow for the first time twice, and two strangers aren't the same person. Real teams solve this with sample size. You have two, so you name it instead.
+
+2. **Synthetic data.** What's fake in your build, and how does that make tasks easier?
+
+3. **Scope.** How many screens does your build cover, and what does the current version have to carry that yours doesn't?
+
+4. **Missing business reality.** What's absent from your build — upsells, legal copy, edge-case items, real menu volume?
+
+5. **Tester expectations.** Your participants knew it was student work. How forgiving did that make them?
+
+6. **Moderator effect.** You built the thing you tested and you know where the good path is. Where might that have leaked into how you ran the session?
+
+#### Application to my project
+
+I used the same two participants, so their familiarity with the original ordering experience may have contributed to their faster performance. During Week 2, P1 reported difficulty reading the smaller text, while P2 completed the session more quickly.
+
+My redesigned build uses a simplified Riverbend Grill menu, placeholder food illustrations, programmed pricing, and simulated payment rather than a complete restaurant ordering system. It does not reproduce the full complexity of a production website.
+
+Because I developed the prototype, I also knew where the pricing information was located. My familiarity with the interface could have influenced the session, although I did not separately document this effect.
+
+#### Two of my own
+
+7. **Repaired discount functionality.**
+
+   During development on November 27, 2026, I repaired the FARO5 discount functionality in my redesigned prototype. The discount was programmed to apply $5 off eligible orders and recalculate the displayed pricing.
+
+   Neither participant successfully applied FARO5 during Week 2, while both succeeded during Week 6. This improvement may be related to the functional repair rather than the placement of the pricing breakdown.
+
+   Applying the discount also changes the displayed charges, which may influence how participants interpret their total. The original legacy discount failure remains undiagnosed.
+
+8. **Unequal checkout endpoints.**
+
+   Both participants completed checkout during Week 2, but neither completed checkout during Week 6 because the checkout button did not respond.
+
+   This means that the recorded session times do not represent equivalent completed experiences. Participants may have finished their sessions sooner because they could not proceed rather than because the redesigned ordering process was more efficient.
+
+   This technical failure prevents me from separating improved navigation speed from the effect of an incomplete checkout experience.
+
+**The honest question:**
+
+I believe the placement of the pricing breakdown contributed to both participants finding it more easily. However, I cannot determine how much of the improvement resulted from the design itself.
+
+Previous experience with the ordering process, repaired discount functionality, the change in testing device, the simplified prototype, and the incomplete checkout experience all weaken the comparison.
+
+### 5. The framing sentence
+
+Directional signal from four sessions, not statistically meaningful.
+
+These four sessions covered two individual participants because I recruited the same two adults from Week 2.
+
+Before this could ship, we'd need to run a randomized comparative usability test with 40 participants measuring unaided fee breakdown discovery, accurate understanding of charges, and successful checkout completion, and the result that would settle it is at least 18 of 20 participants using the redesigned version independently locating and accurately explaining their charges, with checkout completion at least as high as the original version.
+
+### 6. What I'd change now
+
+After reviewing both sessions, the first thing I would change is the checkout functionality. Even though both participants were able to find the pricing breakdown and successfully apply the discount, neither could finish ordering. I would also consider replacing the placeholder illustrations with actual food photographs because both participants mentioned wanting to see pictures of their meals. Another improvement would be displaying the quantity of each selected item directly on the menu screen, as suggested by P2. I would keep the itemized pricing breakdown because both participants were able to locate it. These changes are deferred until after this comparison so that the documented results remain connected to the exact version that was tested. My next priority would be repairing checkout and repeating the usability test with individual task timing and consistent testing conditions.
