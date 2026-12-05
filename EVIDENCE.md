@@ -119,81 +119,24 @@ Script: The five tasks in Section 4, “Usability Testing Script,” above were 
 Participants: Two different adults outside DSN 326, identified here as P1 and P2.
 Setup: Both received the Guest — first order role card, and I read the consent line to both.
 
-Raw task results
 
-Task from the Week 1 script
+### Raw Task Results
 
-P1 completed?
+| Task from the Week 1 script | P1 completed? | P1 time | P2 completed? | P2 time | Observations |
+|---|---|---|---|---|---|
+| 1. Choose Dinner | Yes | Not recorded | Yes | Not recorded | P1 read the menu carefully. P2 selected two orders of chips and salsa and a chicken tinga burrito. |
+| 2. Change Your Mind | Yes | Not recorded | Yes | Not recorded | Both changed their orders. Specific changes were not recorded. |
+| 3. Use a Discount | No | Not recorded | No | Not recorded | Both found the promo entry field, but FARO5 did not work. The reason for the failure was not established. |
+| 4. Understand the Total | Yes* | Not recorded | Yes* | Not recorded | Both reported confidence in the total, but neither located the itemized breakdown. P1 questioned the cost. P2 reported no hidden fees. |
+| 5. Finish Ordering | Yes | Not recorded | Yes | Not recorded | Both completed test checkout using saved payment options. |
 
-P1 time
+**Total session time:**
+- P1: 5:00
+- P2: 1:24
 
-P2 completed?
+Individual task times were not recorded during Week 2. This limits direct task-by-task timing comparisons in Week 6.
 
-P2 time
-
-Observations
-
-1. Choose Dinner
-
-Yes
-
-Not separately recorded
-
-Yes
-
-Not separately recorded
-
-P1 read the menu carefully. P2 selected two orders of chips and salsa and a chicken tinga burrito.
-
-2. Change Your Mind
-
-Yes
-
-Not separately recorded
-
-Yes
-
-Not separately recorded
-
-Both made a change to their orders. Specific changes were not recorded.
-
-3. Use a Discount
-
-No
-
-Not separately recorded
-
-No
-
-Not separately recorded
-
-Both found where to enter FARO5, but the code did not work and no discount was applied. The reason for the error was not established.
-
-4. Understand the Total
-
-Yes*
-
-Not separately recorded
-
-Yes*
-
-Not separately recorded
-
-Both said they felt confident about the total, but neither located the itemized breakdown. P1 reviewed why the order cost so much; P2 said there were no hidden fees.
-
-5. Finish Ordering
-
-Yes
-
-Not separately recorded
-
-Yes
-
-Not separately recorded
-
-Both completed the test checkout. Both liked that payment cards saved on their phones appeared as payment options, which made this step feel quick.
-
-Total session time: P1: 5:00; P2: 1:24. These are overall times, not sums of recorded task times. I did not time each task separately, which is a limitation of these baseline records. Task 4 is marked completed based on participants reporting confidence in their final total, not on their ability to find the breakdown.
+*Task 4 was marked completed based on participants reporting confidence in their final total, not their ability to locate the itemized breakdown.
 
 Specific moments and observation notes
 
