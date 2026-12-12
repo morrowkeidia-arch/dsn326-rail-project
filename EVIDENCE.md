@@ -359,3 +359,56 @@ Before this could ship, we'd need to run a randomized comparative usability test
 ### 6. What I'd change now
 
 After reviewing both sessions, the first thing I would change is the checkout functionality. Even though both participants were able to find the pricing breakdown and successfully apply the discount, neither could finish ordering. I would also consider replacing the placeholder illustrations with actual food photographs because both participants mentioned wanting to see pictures of their meals. Another improvement would be displaying the quantity of each selected item directly on the menu screen, as suggested by P2. I would keep the itemized pricing breakdown because both participants were able to locate it. These changes are deferred until after this comparison so that the documented results remain connected to the exact version that was tested. My next priority would be repairing checkout and repeating the usability test with individual task timing and consistent testing conditions.
+
+## Week 7 — Final Build Verification
+Date: December 11, 2026
+Tester: Keidia Morrow
+Environment: Chrome desktop, iPhone 16 device
+emulation (393 × 852 CSS pixels), and Chrome Incognito.
+
+| Test | Observed result | Status |
+|---|---|---|
+| Desktop cart | Items on left; pricing on right | Pass |
+| Mobile cart | Single-column responsive layout | Pass |
+| FARO5 | $5.00 discount applied | Pass |
+| Price rounding | Corrected $25.57 to $25.58 | Pass |
+| Item removal | Subtotal and total recalculated | Pass |
+| Cart reset | Zero items after successful order | Pass |
+| Desktop checkout | Confirmation #5550 displayed | Pass |
+| Mobile checkout | Confirmation #5037 displayed | Pass |
+| Loading preview | Skeleton placeholders displayed | Visual pass |
+| Error preview | Error message and retry button displayed | Visual pass |
+| Offline preview | Connection warning displayed | Visual pass |
+| Reset | Normal cart restored with items retained | Pass |
+| Empty cart | $0.00 total and disabled checkout | Visual pass |
+| Offline payment | Order blocked; warning displayed | Pass |
+| Public access | Website opened without login | Pass |
+| Incognito checkout | Confirmation #6792 displayed | Pass |
+
+### Week 7 Findings
+
+The checkout failure identified during Week 6 was
+corrected. Additional changes reset the cart after
+payment, corrected monetary rounding, and implemented
+a two-column desktop cart at 1024px and above.
+
+The mobile cart retains a single-column layout.
+The displayed pricing remained consistent between
+the cart and checkout screens.
+
+### Limitations
+
+These were designer-led functional verification tests,
+not additional independent usability sessions.
+The original Week 2 and Week 6 results remain unchanged.
+
+Network failure states were simulated. Actual network
+recovery and persistent cart storage were not verified.
+Restaurant-controlled pricing, taxes, optional tips,
+and a full WCAG 2.2 AA audit remain outstanding.
+
+No real payment was processed.
+
+### Final Working Build
+
+https://morrowkeidia-arch.github.io/dsn326-rail-project/
