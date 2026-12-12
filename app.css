@@ -107,3 +107,36 @@ body { background: var(--neutral-100); }
   .prototype-view { max-width: 920px; margin: 0 auto; }
   .prototype-header { border-bottom-color: var(--border-default); }
 }
+
+/* HEARD-204: Two-column desktop cart */
+@media (min-width: 1024px) {
+  #cart-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: var(--space-inset-md);
+    align-items: start;
+  }
+
+  #cart-content > .prototype-cart-list {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    margin-bottom: 0;
+    min-width: 0;
+  }
+
+  #cart-content > .prototype-promo {
+    grid-column: 2;
+    grid-row: 1;
+    margin-bottom: 0;
+    min-width: 0;
+  }
+
+  #cart-content > .prototype-summary {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  #cart-content > .prototype-empty {
+    grid-column: 1 / -1;
+  }
+}
