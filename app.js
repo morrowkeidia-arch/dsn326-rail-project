@@ -164,8 +164,32 @@
     }
     if (target.dataset.action) { if (target.dataset.action === 'menu') { state.order = null; navigate('menu'); } else navigate(target.dataset.action); return; }
    
-if (target.hasAttribute('data-place-order')) { if (state.mode === 'offline') { toast('Reconnect to place your order.', 'warning'); return; } target.classList.add('rail-button--loading'); target.disabled = true; target.innerHTML = '<span class="rail-button__spinner" aria-hidden="true"></span> Processing'; window.setTimeout(() => { state.order = String(1000 + Math.floor(Math.random() * 8999)); render(); }, 700); }
-  });
+
+    if (target.hasAttribute('data-place-order')) {
+      if (state.mode !== 'ready') {
+        toast('Please reconnect or reset before placing your order.', 'warning');
+        return;
+      }
+
+      if (!state.cart.length || target.disabled) return;
+
+      target.classList.add('rail-button--loading');
+      target.disabled = true;
+      target.innerHTML = 'Processing...';
+
+      window.setTimeout(() => {
+        state.order = String(1000 + Math.floor(Math.random() * 8999));
+        state.cart = [];
+        state.promo = false;
+        state.promoCode = '';
+        state.promoMessage = '';
+        state.promoStatus = 'idle';
+        state.payment = 'card';
+        render();
+      }, 700);
+
+      return;
+    }  });
   $('#nav-backdrop').addEventListener('click', closeNavigation);
   $('#account-nav').addEventListener('close', () => {
     $('#nav-backdrop').hidden = true;
