@@ -163,7 +163,8 @@
       return;
     }
     if (target.dataset.action) { if (target.dataset.action === 'menu') { state.order = null; navigate('menu'); } else navigate(target.dataset.action); return; }
-    if (target.dataset.placeOrder) { if (state.mode === 'offline') { toast('Reconnect to place your order.', 'warning'); return; } target.classList.add('rail-button--loading'); target.disabled = true; target.innerHTML = '<span class="rail-button__spinner" aria-hidden="true"></span> Processing'; window.setTimeout(() => { state.order = String(1000 + Math.floor(Math.random() * 8999)); render(); }, 700); }
+   
+if (target.hasAttribute('data-place-order')) { if (state.mode === 'offline') { toast('Reconnect to place your order.', 'warning'); return; } target.classList.add('rail-button--loading'); target.disabled = true; target.innerHTML = '<span class="rail-button__spinner" aria-hidden="true"></span> Processing'; window.setTimeout(() => { state.order = String(1000 + Math.floor(Math.random() * 8999)); render(); }, 700); }
   });
   $('#nav-backdrop').addEventListener('click', closeNavigation);
   $('#account-nav').addEventListener('close', () => {
