@@ -25,8 +25,9 @@
   const itemFor = (id) => FLAT_MENU.find((item) => item.id === id);
   const count = () => state.cart.reduce((sum, line) => sum + line.qty, 0);
   const subtotal = () => state.cart.reduce((sum, line) => sum + itemFor(line.id).price * line.qty, 0);
-  const discount = () => state.promo ? PROMO_AMOUNT : 0;
-  const serviceFee = () => (subtotal() - discount()) * SERVICE_FEE_RATE;
+  
+  const serviceFee = () => Math.round((Math.round(subtotal() * 100) - Math.round(discount() * 100)) * SERVICE_FEE_RATE) / 100;
+  const total = () => Math.round((subtotal() - discount() + serviceFee()) * 100) / 100;
   const total = () => subtotal() - discount() + serviceFee();
 
   function escapeText(value) { return String(value).replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char])); }
