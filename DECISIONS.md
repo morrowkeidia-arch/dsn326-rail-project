@@ -345,3 +345,100 @@ The subtotal was $28.25, the discount was $5.00, the service fee was $2.33, and 
 The Bolt development history confirms that the discount functionality was repaired on November 27, 2026. This introduces a confound because improvements in Task 3 may result from repaired functionality rather than improved pricing transparency.
 
 The original Week 2 legacy discount failure remains undiagnosed.
+
+## Week 7 — Final Design Decisions
+**Author:** Keidia Morrow
+**Date:** December 11, 2026
+**Ticket:** HEARD-204
+
+### Decision 1: Checkout Functionality
+
+The Week 6 usability sessions revealed that the
+payment button did not respond for either participant.
+I corrected the JavaScript event handler and verified
+successful simulated checkout on desktop and mobile.
+
+### Decision 2: Cart Reset
+
+After completing an order, the cart previously
+retained the purchased items. I updated the order
+confirmation logic to clear the cart, discount code,
+and payment selection after successful checkout.
+
+### Decision 3: Pricing Accuracy
+
+Testing revealed a one-cent discrepancy between the
+itemized charges and the estimated total. I corrected
+the monetary rounding calculations so the displayed
+charges match the final total.
+
+The two-item order with FARO5 now correctly displays
+$25.58 instead of $25.57.
+
+### Decision 4: Responsive Layout
+
+I implemented a two-column desktop cart at 1024px
+and above. Cart items appear on the left, while
+the discount and pricing breakdown appear on the
+right. Mobile retains a single-column layout.
+
+This addresses the layout gap identified during
+the specification review without adding another
+checkout step.
+
+### Decision 5: Scope and Cuts
+
+I prioritized accurate pricing, successful checkout,
+responsive layouts, and failure-state feedback.
+
+Additional food photography, optional tipping,
+production tax calculations, and restaurant-controlled
+fee integration remain outside the completed prototype.
+
+These improvements require additional design,
+engineering, and verification before production release.
+
+### Final Recommendation
+
+The prototype is ready for academic design review.
+I recommend holding production release until pricing
+comprehension, restaurant configuration, accessibility,
+and real network behavior are fully validated.
+
+The Week 7 functional tests do not replace the
+original Week 2 and Week 6 usability results.
+
+## Final AI Disclosure — Week 7
+
+**AI tools used:** ChatGPT and Bolt.
+
+**Purpose:** AI assisted with organizing research,
+drafting and revising specifications, developing
+the sprint package and case study, generating
+prototype code, troubleshooting JavaScript and CSS,
+and preparing project documentation.
+
+**Human verification:** I manually reviewed and edited
+the code, committed changes through GitHub, tested
+the published website, and captured screenshots
+of desktop, mobile, checkout, and failure states.
+
+**AI errors and corrections:** During debugging,
+incorrect line-number guidance resulted in a missing
+discount calculation and a duplicate total declaration.
+I corrected these issues with further AI assistance
+and verified the resulting total on the live website.
+
+**AI limitations:** AI-assisted specification feedback
+was not treated as independent human usability
+research. Proposed acceptance criteria and production
+behavior were distinguished from verified functionality.
+
+**Ownership:** I am responsible for the final design
+decisions, implementation review, testing, and
+submitted project. Original participant observations
+were retained without replacing them with generated
+research results.
+
+**Final public build:**
+https://morrowkeidia-arch.github.io/dsn326-rail-project/
